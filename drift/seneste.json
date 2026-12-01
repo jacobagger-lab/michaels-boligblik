@@ -1,52 +1,52 @@
 {
-  "checkedAt": "2026-11-30T05:17:26Z",
+  "checkedAt": "2026-12-01T05:17:21Z",
   "radiusKm": 12,
-  "uniqueLinkedHomes": 242,
+  "uniqueLinkedHomes": 243,
   "sources": {
     "Nybolig": {
       "status": "ok",
       "count": 39,
-      "updatedAt": "2026-11-30T05:17:26Z"
+      "updatedAt": "2026-12-01T05:17:21Z"
     },
     "home": {
       "status": "ok",
-      "count": 56,
-      "updatedAt": "2026-11-30T05:17:26Z"
+      "count": 57,
+      "updatedAt": "2026-12-01T05:17:21Z"
     },
     "danbolig": {
       "status": "ok",
       "count": 41,
-      "updatedAt": "2026-11-30T05:17:26Z"
+      "updatedAt": "2026-12-01T05:17:21Z"
     },
     "LokalBolig": {
       "status": "ok",
       "count": 46,
-      "updatedAt": "2026-11-30T05:17:26Z"
+      "updatedAt": "2026-12-01T05:17:21Z"
     },
     "Estate": {
       "status": "ok",
       "count": 31,
-      "updatedAt": "2026-11-30T05:17:26Z"
+      "updatedAt": "2026-12-01T05:17:21Z"
     },
     "Nordkystmæglerne": {
       "status": "ok",
       "count": 0,
-      "updatedAt": "2026-11-30T05:17:26Z"
+      "updatedAt": "2026-12-01T05:17:21Z"
     },
     "Ivan Eltoft Nielsen": {
       "status": "ok",
       "count": 16,
-      "updatedAt": "2026-11-30T05:17:26Z"
+      "updatedAt": "2026-12-01T05:17:21Z"
     },
     "&LIVING": {
       "status": "ok",
       "count": 9,
-      "updatedAt": "2026-11-30T05:17:26Z"
+      "updatedAt": "2026-12-01T05:17:21Z"
     },
     "LILIENHOFF": {
       "status": "ok",
       "count": 5,
-      "updatedAt": "2026-11-30T05:17:26Z"
+      "updatedAt": "2026-12-01T05:17:21Z"
     }
   },
   "trigger": {
@@ -54,7 +54,7 @@
     "automatic": true,
     "forced": false,
     "actor": "jacobagger-lab",
-    "runUrl": "https://github.com/jacobagger-lab/michaels-boligblik/actions/runs/46358553804",
-    "commitSha": "c6a8aacdd01d51816b230e01ab2090e2ec672973"
+    "runUrl": "https://github.com/jacobagger-lab/michaels-boligblik/actions/runs/46581825543",
+    "commitSha": "b63a36a51263716900b6203cd62859925086bd8e"
   }
 }
