@@ -1,52 +1,52 @@
 {
-  "checkedAt": "2026-12-04T05:17:22Z",
+  "checkedAt": "2026-12-05T05:17:18Z",
   "radiusKm": 12,
-  "uniqueLinkedHomes": 248,
+  "uniqueLinkedHomes": 247,
   "sources": {
     "Nybolig": {
       "status": "ok",
-      "count": 39,
-      "updatedAt": "2026-12-04T05:17:22Z"
+      "count": 38,
+      "updatedAt": "2026-12-05T05:17:18Z"
     },
     "home": {
       "status": "ok",
       "count": 58,
-      "updatedAt": "2026-12-04T05:17:22Z"
+      "updatedAt": "2026-12-05T05:17:18Z"
     },
     "danbolig": {
       "status": "ok",
       "count": 41,
-      "updatedAt": "2026-12-04T05:17:22Z"
+      "updatedAt": "2026-12-05T05:17:18Z"
     },
     "LokalBolig": {
       "status": "ok",
       "count": 47,
-      "updatedAt": "2026-12-04T05:17:22Z"
+      "updatedAt": "2026-12-05T05:17:18Z"
     },
     "Estate": {
       "status": "ok",
       "count": 33,
-      "updatedAt": "2026-12-04T05:17:22Z"
+      "updatedAt": "2026-12-05T05:17:18Z"
     },
     "Nordkystmæglerne": {
       "status": "ok",
       "count": 0,
-      "updatedAt": "2026-12-04T05:17:22Z"
+      "updatedAt": "2026-12-05T05:17:18Z"
     },
     "Ivan Eltoft Nielsen": {
       "status": "ok",
       "count": 17,
-      "updatedAt": "2026-12-04T05:17:22Z"
+      "updatedAt": "2026-12-05T05:17:18Z"
     },
     "&LIVING": {
       "status": "ok",
       "count": 9,
-      "updatedAt": "2026-12-04T05:17:22Z"
+      "updatedAt": "2026-12-05T05:17:18Z"
     },
     "LILIENHOFF": {
       "status": "ok",
       "count": 5,
-      "updatedAt": "2026-12-04T05:17:22Z"
+      "updatedAt": "2026-12-05T05:17:18Z"
     }
   },
   "trigger": {
@@ -54,7 +54,7 @@
     "automatic": true,
     "forced": false,
     "actor": "jacobagger-lab",
-    "runUrl": "https://github.com/jacobagger-lab/michaels-boligblik/actions/runs/47272737791",
-    "commitSha": "71908588e2d14bbf899e2bd9dc5e2d1f79f7dcac"
+    "runUrl": "https://github.com/jacobagger-lab/michaels-boligblik/actions/runs/47483036851",
+    "commitSha": "5c39f4844a563ef4c33b03b6d580d1017862991f"
   }
 }
