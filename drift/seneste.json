@@ -1,52 +1,52 @@
 {
-  "checkedAt": "2026-12-06T05:17:25Z",
+  "checkedAt": "2026-12-07T05:17:28Z",
   "radiusKm": 12,
-  "uniqueLinkedHomes": 247,
+  "uniqueLinkedHomes": 249,
   "sources": {
     "Nybolig": {
       "status": "ok",
       "count": 38,
-      "updatedAt": "2026-12-06T05:17:25Z"
+      "updatedAt": "2026-12-07T05:17:28Z"
     },
     "home": {
       "status": "ok",
-      "count": 58,
-      "updatedAt": "2026-12-06T05:17:25Z"
+      "count": 60,
+      "updatedAt": "2026-12-07T05:17:28Z"
     },
     "danbolig": {
       "status": "ok",
       "count": 41,
-      "updatedAt": "2026-12-06T05:17:25Z"
+      "updatedAt": "2026-12-07T05:17:28Z"
     },
     "LokalBolig": {
       "status": "ok",
       "count": 47,
-      "updatedAt": "2026-12-06T05:17:25Z"
+      "updatedAt": "2026-12-07T05:17:28Z"
     },
     "Estate": {
       "status": "ok",
       "count": 33,
-      "updatedAt": "2026-12-06T05:17:25Z"
+      "updatedAt": "2026-12-07T05:17:28Z"
     },
     "Nordkystmæglerne": {
       "status": "ok",
       "count": 0,
-      "updatedAt": "2026-12-06T05:17:25Z"
+      "updatedAt": "2026-12-07T05:17:28Z"
     },
     "Ivan Eltoft Nielsen": {
       "status": "ok",
       "count": 17,
-      "updatedAt": "2026-12-06T05:17:25Z"
+      "updatedAt": "2026-12-07T05:17:28Z"
     },
     "&LIVING": {
       "status": "ok",
       "count": 9,
-      "updatedAt": "2026-12-06T05:17:25Z"
+      "updatedAt": "2026-12-07T05:17:28Z"
     },
     "LILIENHOFF": {
       "status": "ok",
       "count": 5,
-      "updatedAt": "2026-12-06T05:17:25Z"
+      "updatedAt": "2026-12-07T05:17:28Z"
     }
   },
   "trigger": {
@@ -54,7 +54,7 @@
     "automatic": true,
     "forced": false,
     "actor": "jacobagger-lab",
-    "runUrl": "https://github.com/jacobagger-lab/michaels-boligblik/actions/runs/47612321549",
-    "commitSha": "b369e2bb679c735d37618d00f6a32bd78fd29e33"
+    "runUrl": "https://github.com/jacobagger-lab/michaels-boligblik/actions/runs/47755147492",
+    "commitSha": "c00b6e3b37d407f4cbfe5fc145fddee2c71e2eb8"
   }
 }
