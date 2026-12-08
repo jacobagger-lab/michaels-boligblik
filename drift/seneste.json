@@ -1,52 +1,52 @@
 {
-  "checkedAt": "2026-12-07T05:17:28Z",
+  "checkedAt": "2026-12-08T05:17:21Z",
   "radiusKm": 12,
   "uniqueLinkedHomes": 249,
   "sources": {
     "Nybolig": {
       "status": "ok",
-      "count": 38,
-      "updatedAt": "2026-12-07T05:17:28Z"
+      "count": 39,
+      "updatedAt": "2026-12-08T05:17:21Z"
     },
     "home": {
       "status": "ok",
       "count": 60,
-      "updatedAt": "2026-12-07T05:17:28Z"
+      "updatedAt": "2026-12-08T05:17:21Z"
     },
     "danbolig": {
       "status": "ok",
       "count": 41,
-      "updatedAt": "2026-12-07T05:17:28Z"
+      "updatedAt": "2026-12-08T05:17:21Z"
     },
     "LokalBolig": {
       "status": "ok",
       "count": 47,
-      "updatedAt": "2026-12-07T05:17:28Z"
+      "updatedAt": "2026-12-08T05:17:21Z"
     },
     "Estate": {
       "status": "ok",
       "count": 33,
-      "updatedAt": "2026-12-07T05:17:28Z"
+      "updatedAt": "2026-12-08T05:17:21Z"
     },
     "Nordkystmæglerne": {
       "status": "ok",
       "count": 0,
-      "updatedAt": "2026-12-07T05:17:28Z"
+      "updatedAt": "2026-12-08T05:17:21Z"
     },
     "Ivan Eltoft Nielsen": {
       "status": "ok",
       "count": 17,
-      "updatedAt": "2026-12-07T05:17:28Z"
+      "updatedAt": "2026-12-08T05:17:21Z"
     },
     "&LIVING": {
       "status": "ok",
-      "count": 9,
-      "updatedAt": "2026-12-07T05:17:28Z"
+      "count": 8,
+      "updatedAt": "2026-12-08T05:17:21Z"
     },
     "LILIENHOFF": {
       "status": "ok",
       "count": 5,
-      "updatedAt": "2026-12-07T05:17:28Z"
+      "updatedAt": "2026-12-08T05:17:21Z"
     }
   },
   "trigger": {
@@ -54,7 +54,7 @@
     "automatic": true,
     "forced": false,
     "actor": "jacobagger-lab",
-    "runUrl": "https://github.com/jacobagger-lab/michaels-boligblik/actions/runs/47755147492",
-    "commitSha": "c00b6e3b37d407f4cbfe5fc145fddee2c71e2eb8"
+    "runUrl": "https://github.com/jacobagger-lab/michaels-boligblik/actions/runs/47993068666",
+    "commitSha": "75c867aeda71b641e41a4fb177bee6a30aab1cc0"
   }
 }
