@@ -1,52 +1,52 @@
 {
-  "checkedAt": "2026-12-14T05:17:19Z",
+  "checkedAt": "2026-12-15T05:17:19Z",
   "radiusKm": 12,
-  "uniqueLinkedHomes": 246,
+  "uniqueLinkedHomes": 240,
   "sources": {
     "Nybolig": {
       "status": "ok",
-      "count": 38,
-      "updatedAt": "2026-12-14T05:17:19Z"
+      "count": 37,
+      "updatedAt": "2026-12-15T05:17:19Z"
     },
     "home": {
       "status": "ok",
-      "count": 57,
-      "updatedAt": "2026-12-14T05:17:19Z"
+      "count": 55,
+      "updatedAt": "2026-12-15T05:17:19Z"
     },
     "danbolig": {
       "status": "ok",
-      "count": 42,
-      "updatedAt": "2026-12-14T05:17:19Z"
+      "count": 40,
+      "updatedAt": "2026-12-15T05:17:19Z"
     },
     "LokalBolig": {
       "status": "ok",
       "count": 47,
-      "updatedAt": "2026-12-14T05:17:19Z"
+      "updatedAt": "2026-12-15T05:17:19Z"
     },
     "Estate": {
       "status": "ok",
       "count": 34,
-      "updatedAt": "2026-12-14T05:17:19Z"
+      "updatedAt": "2026-12-15T05:17:19Z"
     },
     "Nordkystmæglerne": {
       "status": "ok",
       "count": 0,
-      "updatedAt": "2026-12-14T05:17:19Z"
+      "updatedAt": "2026-12-15T05:17:19Z"
     },
     "Ivan Eltoft Nielsen": {
       "status": "ok",
       "count": 17,
-      "updatedAt": "2026-12-14T05:17:19Z"
+      "updatedAt": "2026-12-15T05:17:19Z"
     },
     "&LIVING": {
       "status": "ok",
-      "count": 7,
-      "updatedAt": "2026-12-14T05:17:19Z"
+      "count": 6,
+      "updatedAt": "2026-12-15T05:17:19Z"
     },
     "LILIENHOFF": {
       "status": "ok",
       "count": 5,
-      "updatedAt": "2026-12-14T05:17:19Z"
+      "updatedAt": "2026-12-15T05:17:19Z"
     }
   },
   "trigger": {
@@ -54,7 +54,7 @@
     "automatic": true,
     "forced": false,
     "actor": "jacobagger-lab",
-    "runUrl": "https://github.com/jacobagger-lab/michaels-boligblik/actions/runs/49218241593",
-    "commitSha": "ab621b792ab6e4a5ba04942d55cfdfe2f95851ea"
+    "runUrl": "https://github.com/jacobagger-lab/michaels-boligblik/actions/runs/49469759495",
+    "commitSha": "4de0add7ba07ae0f7a24ff6b7376b66addfd9f2a"
   }
 }
