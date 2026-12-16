@@ -1,52 +1,52 @@
 {
-  "checkedAt": "2026-12-15T05:17:19Z",
+  "checkedAt": "2026-12-16T05:17:21Z",
   "radiusKm": 12,
-  "uniqueLinkedHomes": 240,
+  "uniqueLinkedHomes": 238,
   "sources": {
     "Nybolig": {
       "status": "ok",
-      "count": 37,
-      "updatedAt": "2026-12-15T05:17:19Z"
+      "count": 36,
+      "updatedAt": "2026-12-16T05:17:21Z"
     },
     "home": {
       "status": "ok",
-      "count": 55,
-      "updatedAt": "2026-12-15T05:17:19Z"
+      "count": 54,
+      "updatedAt": "2026-12-16T05:17:21Z"
     },
     "danbolig": {
-      "status": "ok",
+      "status": "delayed",
       "count": 40,
       "updatedAt": "2026-12-15T05:17:19Z"
     },
     "LokalBolig": {
       "status": "ok",
       "count": 47,
-      "updatedAt": "2026-12-15T05:17:19Z"
+      "updatedAt": "2026-12-16T05:17:21Z"
     },
     "Estate": {
       "status": "ok",
       "count": 34,
-      "updatedAt": "2026-12-15T05:17:19Z"
+      "updatedAt": "2026-12-16T05:17:21Z"
     },
     "Nordkystmæglerne": {
       "status": "ok",
       "count": 0,
-      "updatedAt": "2026-12-15T05:17:19Z"
+      "updatedAt": "2026-12-16T05:17:21Z"
     },
     "Ivan Eltoft Nielsen": {
       "status": "ok",
       "count": 17,
-      "updatedAt": "2026-12-15T05:17:19Z"
+      "updatedAt": "2026-12-16T05:17:21Z"
     },
     "&LIVING": {
       "status": "ok",
       "count": 6,
-      "updatedAt": "2026-12-15T05:17:19Z"
+      "updatedAt": "2026-12-16T05:17:21Z"
     },
     "LILIENHOFF": {
       "status": "ok",
       "count": 5,
-      "updatedAt": "2026-12-15T05:17:19Z"
+      "updatedAt": "2026-12-16T05:17:21Z"
     }
   },
   "trigger": {
@@ -54,7 +54,7 @@
     "automatic": true,
     "forced": false,
     "actor": "jacobagger-lab",
-    "runUrl": "https://github.com/jacobagger-lab/michaels-boligblik/actions/runs/49469759495",
-    "commitSha": "4de0add7ba07ae0f7a24ff6b7376b66addfd9f2a"
+    "runUrl": "https://github.com/jacobagger-lab/michaels-boligblik/actions/runs/49725155379",
+    "commitSha": "f01bcd6b3987426ef9b924c8d02250c0affb0eca"
   }
 }
