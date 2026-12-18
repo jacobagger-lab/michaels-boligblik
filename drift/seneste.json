@@ -1,52 +1,52 @@
 {
-  "checkedAt": "2026-12-17T05:17:19Z",
+  "checkedAt": "2026-12-18T05:17:19Z",
   "radiusKm": 12,
-  "uniqueLinkedHomes": 238,
+  "uniqueLinkedHomes": 239,
   "sources": {
     "Nybolig": {
       "status": "ok",
-      "count": 37,
-      "updatedAt": "2026-12-17T05:17:19Z"
+      "count": 38,
+      "updatedAt": "2026-12-18T05:17:19Z"
     },
     "home": {
       "status": "ok",
       "count": 53,
-      "updatedAt": "2026-12-17T05:17:19Z"
+      "updatedAt": "2026-12-18T05:17:19Z"
     },
     "danbolig": {
       "status": "ok",
       "count": 40,
-      "updatedAt": "2026-12-17T05:17:19Z"
+      "updatedAt": "2026-12-18T05:17:19Z"
     },
     "LokalBolig": {
       "status": "ok",
-      "count": 47,
-      "updatedAt": "2026-12-17T05:17:19Z"
+      "count": 48,
+      "updatedAt": "2026-12-18T05:17:19Z"
     },
     "Estate": {
       "status": "ok",
-      "count": 34,
-      "updatedAt": "2026-12-17T05:17:19Z"
+      "count": 33,
+      "updatedAt": "2026-12-18T05:17:19Z"
     },
     "Nordkystmæglerne": {
       "status": "ok",
       "count": 0,
-      "updatedAt": "2026-12-17T05:17:19Z"
+      "updatedAt": "2026-12-18T05:17:19Z"
     },
     "Ivan Eltoft Nielsen": {
       "status": "ok",
       "count": 17,
-      "updatedAt": "2026-12-17T05:17:19Z"
+      "updatedAt": "2026-12-18T05:17:19Z"
     },
     "&LIVING": {
       "status": "ok",
       "count": 6,
-      "updatedAt": "2026-12-17T05:17:19Z"
+      "updatedAt": "2026-12-18T05:17:19Z"
     },
     "LILIENHOFF": {
       "status": "ok",
       "count": 5,
-      "updatedAt": "2026-12-17T05:17:19Z"
+      "updatedAt": "2026-12-18T05:17:19Z"
     }
   },
   "trigger": {
@@ -54,7 +54,7 @@
     "automatic": true,
     "forced": false,
     "actor": "jacobagger-lab",
-    "runUrl": "https://github.com/jacobagger-lab/michaels-boligblik/actions/runs/49982422479",
-    "commitSha": "641df89637151ff13d7053acc9cc7307a627d535"
+    "runUrl": "https://github.com/jacobagger-lab/michaels-boligblik/actions/runs/50231051260",
+    "commitSha": "ea1b70e1781498188c0a315223a7039edc07b35e"
   }
 }
