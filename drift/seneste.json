@@ -1,52 +1,52 @@
 {
-  "checkedAt": "2026-12-19T06:17:23Z",
+  "checkedAt": "2026-12-19T07:17:22Z",
   "radiusKm": 12,
-  "uniqueLinkedHomes": 239,
+  "uniqueLinkedHomes": 240,
   "sources": {
     "Nybolig": {
       "status": "ok",
       "count": 37,
-      "updatedAt": "2026-12-19T06:17:23Z"
+      "updatedAt": "2026-12-19T07:17:22Z"
     },
     "home": {
       "status": "ok",
       "count": 51,
-      "updatedAt": "2026-12-19T06:17:23Z"
+      "updatedAt": "2026-12-19T07:17:22Z"
     },
     "danbolig": {
       "status": "ok",
       "count": 41,
-      "updatedAt": "2026-12-19T06:17:23Z"
+      "updatedAt": "2026-12-19T07:17:22Z"
     },
     "LokalBolig": {
       "status": "ok",
       "count": 49,
-      "updatedAt": "2026-12-19T06:17:23Z"
+      "updatedAt": "2026-12-19T07:17:22Z"
     },
     "Estate": {
-      "status": "delayed",
-      "count": 33,
-      "updatedAt": "2026-12-18T05:17:19Z"
+      "status": "ok",
+      "count": 34,
+      "updatedAt": "2026-12-19T07:17:22Z"
     },
     "Nordkystmæglerne": {
       "status": "ok",
       "count": 0,
-      "updatedAt": "2026-12-19T06:17:23Z"
+      "updatedAt": "2026-12-19T07:17:22Z"
     },
     "Ivan Eltoft Nielsen": {
       "status": "ok",
       "count": 18,
-      "updatedAt": "2026-12-19T06:17:23Z"
+      "updatedAt": "2026-12-19T07:17:22Z"
     },
     "&LIVING": {
       "status": "ok",
       "count": 6,
-      "updatedAt": "2026-12-19T06:17:23Z"
+      "updatedAt": "2026-12-19T07:17:22Z"
     },
     "LILIENHOFF": {
       "status": "ok",
       "count": 5,
-      "updatedAt": "2026-12-19T06:17:23Z"
+      "updatedAt": "2026-12-19T07:17:22Z"
     }
   },
   "trigger": {
@@ -54,7 +54,7 @@
     "automatic": true,
     "forced": false,
     "actor": "jacobagger-lab",
-    "runUrl": "https://github.com/jacobagger-lab/michaels-boligblik/actions/runs/50453429070",
-    "commitSha": "5a96af966b88017bfefcca77be9178bb5ba15124"
+    "runUrl": "https://github.com/jacobagger-lab/michaels-boligblik/actions/runs/50458920312",
+    "commitSha": "4f9668945e3e4879bad014f9dc834a6c4ade9674"
   }
 }
