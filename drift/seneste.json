@@ -1,52 +1,52 @@
 {
-  "checkedAt": "2026-12-19T07:17:22Z",
+  "checkedAt": "2026-12-20T05:17:24Z",
   "radiusKm": 12,
-  "uniqueLinkedHomes": 240,
+  "uniqueLinkedHomes": 239,
   "sources": {
     "Nybolig": {
       "status": "ok",
       "count": 37,
-      "updatedAt": "2026-12-19T07:17:22Z"
+      "updatedAt": "2026-12-20T05:17:24Z"
     },
     "home": {
       "status": "ok",
       "count": 51,
-      "updatedAt": "2026-12-19T07:17:22Z"
+      "updatedAt": "2026-12-20T05:17:24Z"
     },
     "danbolig": {
       "status": "ok",
-      "count": 41,
-      "updatedAt": "2026-12-19T07:17:22Z"
+      "count": 40,
+      "updatedAt": "2026-12-20T05:17:24Z"
     },
     "LokalBolig": {
       "status": "ok",
       "count": 49,
-      "updatedAt": "2026-12-19T07:17:22Z"
+      "updatedAt": "2026-12-20T05:17:24Z"
     },
     "Estate": {
       "status": "ok",
       "count": 34,
-      "updatedAt": "2026-12-19T07:17:22Z"
+      "updatedAt": "2026-12-20T05:17:24Z"
     },
     "Nordkystmæglerne": {
       "status": "ok",
       "count": 0,
-      "updatedAt": "2026-12-19T07:17:22Z"
+      "updatedAt": "2026-12-20T05:17:24Z"
     },
     "Ivan Eltoft Nielsen": {
       "status": "ok",
       "count": 18,
-      "updatedAt": "2026-12-19T07:17:22Z"
+      "updatedAt": "2026-12-20T05:17:24Z"
     },
     "&LIVING": {
       "status": "ok",
       "count": 6,
-      "updatedAt": "2026-12-19T07:17:22Z"
+      "updatedAt": "2026-12-20T05:17:24Z"
     },
     "LILIENHOFF": {
       "status": "ok",
       "count": 5,
-      "updatedAt": "2026-12-19T07:17:22Z"
+      "updatedAt": "2026-12-20T05:17:24Z"
     }
   },
   "trigger": {
@@ -54,7 +54,7 @@
     "automatic": true,
     "forced": false,
     "actor": "jacobagger-lab",
-    "runUrl": "https://github.com/jacobagger-lab/michaels-boligblik/actions/runs/50458920312",
-    "commitSha": "4f9668945e3e4879bad014f9dc834a6c4ade9674"
+    "runUrl": "https://github.com/jacobagger-lab/michaels-boligblik/actions/runs/50585110482",
+    "commitSha": "cf70bd55fe2ab45bce05c487b7e9d011b273aa3b"
   }
 }
