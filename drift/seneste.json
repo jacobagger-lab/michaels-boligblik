@@ -1,52 +1,52 @@
 {
-  "checkedAt": "2026-12-20T05:17:24Z",
+  "checkedAt": "2026-12-21T05:17:23Z",
   "radiusKm": 12,
-  "uniqueLinkedHomes": 239,
+  "uniqueLinkedHomes": 240,
   "sources": {
     "Nybolig": {
       "status": "ok",
       "count": 37,
-      "updatedAt": "2026-12-20T05:17:24Z"
+      "updatedAt": "2026-12-21T05:17:23Z"
     },
     "home": {
       "status": "ok",
-      "count": 51,
-      "updatedAt": "2026-12-20T05:17:24Z"
+      "count": 52,
+      "updatedAt": "2026-12-21T05:17:23Z"
     },
     "danbolig": {
       "status": "ok",
       "count": 40,
-      "updatedAt": "2026-12-20T05:17:24Z"
+      "updatedAt": "2026-12-21T05:17:23Z"
     },
     "LokalBolig": {
       "status": "ok",
       "count": 49,
-      "updatedAt": "2026-12-20T05:17:24Z"
+      "updatedAt": "2026-12-21T05:17:23Z"
     },
     "Estate": {
       "status": "ok",
       "count": 34,
-      "updatedAt": "2026-12-20T05:17:24Z"
+      "updatedAt": "2026-12-21T05:17:23Z"
     },
     "Nordkystmæglerne": {
       "status": "ok",
       "count": 0,
-      "updatedAt": "2026-12-20T05:17:24Z"
+      "updatedAt": "2026-12-21T05:17:23Z"
     },
     "Ivan Eltoft Nielsen": {
       "status": "ok",
       "count": 18,
-      "updatedAt": "2026-12-20T05:17:24Z"
+      "updatedAt": "2026-12-21T05:17:23Z"
     },
     "&LIVING": {
       "status": "ok",
       "count": 6,
-      "updatedAt": "2026-12-20T05:17:24Z"
+      "updatedAt": "2026-12-21T05:17:23Z"
     },
     "LILIENHOFF": {
       "status": "ok",
       "count": 5,
-      "updatedAt": "2026-12-20T05:17:24Z"
+      "updatedAt": "2026-12-21T05:17:23Z"
     }
   },
   "trigger": {
@@ -54,7 +54,7 @@
     "automatic": true,
     "forced": false,
     "actor": "jacobagger-lab",
-    "runUrl": "https://github.com/jacobagger-lab/michaels-boligblik/actions/runs/50585110482",
-    "commitSha": "cf70bd55fe2ab45bce05c487b7e9d011b273aa3b"
+    "runUrl": "https://github.com/jacobagger-lab/michaels-boligblik/actions/runs/50734042238",
+    "commitSha": "3275f69adf671226af1de7918aee38288c379788"
   }
 }
