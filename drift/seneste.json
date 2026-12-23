@@ -1,52 +1,52 @@
 {
-  "checkedAt": "2026-12-22T05:17:26Z",
+  "checkedAt": "2026-12-23T05:17:27Z",
   "radiusKm": 12,
   "uniqueLinkedHomes": 242,
   "sources": {
     "Nybolig": {
       "status": "ok",
       "count": 38,
-      "updatedAt": "2026-12-22T05:17:26Z"
+      "updatedAt": "2026-12-23T05:17:27Z"
     },
     "home": {
       "status": "ok",
       "count": 52,
-      "updatedAt": "2026-12-22T05:17:26Z"
+      "updatedAt": "2026-12-23T05:17:27Z"
     },
     "danbolig": {
       "status": "ok",
-      "count": 39,
-      "updatedAt": "2026-12-22T05:17:26Z"
+      "count": 40,
+      "updatedAt": "2026-12-23T05:17:27Z"
     },
     "LokalBolig": {
       "status": "ok",
-      "count": 50,
-      "updatedAt": "2026-12-22T05:17:26Z"
+      "count": 49,
+      "updatedAt": "2026-12-23T05:17:27Z"
     },
     "Estate": {
       "status": "ok",
       "count": 34,
-      "updatedAt": "2026-12-22T05:17:26Z"
+      "updatedAt": "2026-12-23T05:17:27Z"
     },
     "Nordkystmæglerne": {
       "status": "ok",
       "count": 0,
-      "updatedAt": "2026-12-22T05:17:26Z"
+      "updatedAt": "2026-12-23T05:17:27Z"
     },
     "Ivan Eltoft Nielsen": {
       "status": "ok",
       "count": 19,
-      "updatedAt": "2026-12-22T05:17:26Z"
+      "updatedAt": "2026-12-23T05:17:27Z"
     },
     "&LIVING": {
       "status": "ok",
       "count": 6,
-      "updatedAt": "2026-12-22T05:17:26Z"
+      "updatedAt": "2026-12-23T05:17:27Z"
     },
     "LILIENHOFF": {
       "status": "ok",
       "count": 5,
-      "updatedAt": "2026-12-22T05:17:26Z"
+      "updatedAt": "2026-12-23T05:17:27Z"
     }
   },
   "trigger": {
@@ -54,7 +54,7 @@
     "automatic": true,
     "forced": false,
     "actor": "jacobagger-lab",
-    "runUrl": "https://github.com/jacobagger-lab/michaels-boligblik/actions/runs/50979543064",
-    "commitSha": "e826ff71711afd46b8d49bf698eddb5758a05838"
+    "runUrl": "https://github.com/jacobagger-lab/michaels-boligblik/actions/runs/51254741006",
+    "commitSha": "f6eab25806801b2af8aed64f549fe3bf8f0287ef"
   }
 }
