@@ -1,37 +1,37 @@
 {
-  "checkedAt": "2026-12-24T11:25:48Z",
+  "checkedAt": "2026-12-24T12:17:26Z",
   "radiusKm": 12,
   "uniqueLinkedHomes": 246,
   "sources": {
     "Nybolig": {
       "status": "ok",
       "count": 40,
-      "updatedAt": "2026-12-24T11:25:48Z"
+      "updatedAt": "2026-12-24T12:17:26Z"
     },
     "home": {
       "status": "ok",
       "count": 52,
-      "updatedAt": "2026-12-24T11:25:48Z"
+      "updatedAt": "2026-12-24T12:17:26Z"
     },
     "danbolig": {
       "status": "ok",
       "count": 41,
-      "updatedAt": "2026-12-24T11:25:48Z"
+      "updatedAt": "2026-12-24T12:17:26Z"
     },
     "LokalBolig": {
-      "status": "delayed",
+      "status": "ok",
       "count": 49,
-      "updatedAt": "2026-12-24T11:17:25Z"
+      "updatedAt": "2026-12-24T12:17:26Z"
     },
     "Estate": {
       "status": "ok",
       "count": 35,
-      "updatedAt": "2026-12-24T11:25:48Z"
+      "updatedAt": "2026-12-24T12:17:26Z"
     },
     "Nordkystmæglerne": {
       "status": "ok",
       "count": 0,
-      "updatedAt": "2026-12-24T11:25:48Z"
+      "updatedAt": "2026-12-24T12:17:26Z"
     },
     "Ivan Eltoft Nielsen": {
       "status": "delayed",
@@ -41,20 +41,20 @@
     "&LIVING": {
       "status": "ok",
       "count": 6,
-      "updatedAt": "2026-12-24T11:25:48Z"
+      "updatedAt": "2026-12-24T12:17:26Z"
     },
     "LILIENHOFF": {
       "status": "ok",
       "count": 5,
-      "updatedAt": "2026-12-24T11:25:48Z"
+      "updatedAt": "2026-12-24T12:17:26Z"
     }
   },
   "trigger": {
-    "event": "schedule",
+    "event": "workflow_dispatch",
     "automatic": true,
     "forced": false,
     "actor": "jacobagger-lab",
-    "runUrl": "https://github.com/jacobagger-lab/michaels-boligblik/actions/runs/51575023367",
-    "commitSha": "e9afe894b4c5c952c3627775d61e9f1abd081e97"
+    "runUrl": "https://github.com/jacobagger-lab/michaels-boligblik/actions/runs/51583228078",
+    "commitSha": "0b575472494762f9989dfa3d35cf51a7f9e8b9e5"
   }
 }
