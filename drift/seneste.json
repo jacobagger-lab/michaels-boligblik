@@ -1,52 +1,52 @@
 {
-  "checkedAt": "2026-12-23T05:17:27Z",
+  "checkedAt": "2026-12-24T05:17:39Z",
   "radiusKm": 12,
-  "uniqueLinkedHomes": 242,
+  "uniqueLinkedHomes": 246,
   "sources": {
     "Nybolig": {
       "status": "ok",
-      "count": 38,
-      "updatedAt": "2026-12-23T05:17:27Z"
+      "count": 40,
+      "updatedAt": "2026-12-24T05:17:39Z"
     },
     "home": {
       "status": "ok",
       "count": 52,
-      "updatedAt": "2026-12-23T05:17:27Z"
+      "updatedAt": "2026-12-24T05:17:39Z"
     },
     "danbolig": {
       "status": "ok",
-      "count": 40,
-      "updatedAt": "2026-12-23T05:17:27Z"
+      "count": 41,
+      "updatedAt": "2026-12-24T05:17:39Z"
     },
     "LokalBolig": {
       "status": "ok",
       "count": 49,
-      "updatedAt": "2026-12-23T05:17:27Z"
+      "updatedAt": "2026-12-24T05:17:39Z"
     },
     "Estate": {
       "status": "ok",
-      "count": 34,
-      "updatedAt": "2026-12-23T05:17:27Z"
+      "count": 35,
+      "updatedAt": "2026-12-24T05:17:39Z"
     },
     "Nordkystmæglerne": {
       "status": "ok",
       "count": 0,
-      "updatedAt": "2026-12-23T05:17:27Z"
+      "updatedAt": "2026-12-24T05:17:39Z"
     },
     "Ivan Eltoft Nielsen": {
-      "status": "ok",
+      "status": "delayed",
       "count": 19,
       "updatedAt": "2026-12-23T05:17:27Z"
     },
     "&LIVING": {
       "status": "ok",
       "count": 6,
-      "updatedAt": "2026-12-23T05:17:27Z"
+      "updatedAt": "2026-12-24T05:17:39Z"
     },
     "LILIENHOFF": {
       "status": "ok",
       "count": 5,
-      "updatedAt": "2026-12-23T05:17:27Z"
+      "updatedAt": "2026-12-24T05:17:39Z"
     }
   },
   "trigger": {
@@ -54,7 +54,7 @@
     "automatic": true,
     "forced": false,
     "actor": "jacobagger-lab",
-    "runUrl": "https://github.com/jacobagger-lab/michaels-boligblik/actions/runs/51254741006",
-    "commitSha": "f6eab25806801b2af8aed64f549fe3bf8f0287ef"
+    "runUrl": "https://github.com/jacobagger-lab/michaels-boligblik/actions/runs/51516320195",
+    "commitSha": "0bb53ba76b8115d50f28d40a0766b63e6d61ad49"
   }
 }
